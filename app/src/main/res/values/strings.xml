@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AccessibilityLock</string>
+    <string name="enter_pin">Enter PIN</string>
+    <string name="invalid_pin">Invalid PIN</string>
+    <string name="access_granted">Access granted</string>
+    <string name="error_incorrect_pin">Incorrect PIN</string>
+    <string name="input_pin">Please enter your 4-digit PIN</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/accessibility_service_description"
+
+    android:accessibilityEventTypes="windowStateChanged|typeWindowContentChanged"
+
+    android:accessibilityFeedbackType="none"
+
+    android:notificationTimeout="0"
+
+    android:canRetrieveEnhancedAccessibilityJavaContent="true"
+
+    android:canRequestTouchExplorationMode="false"
+
+    android:canRequestFilterKeyEvents="false"
+
+    android:canRequestImproveAccessibility="false"
+
+    android:flags="default"
+
+    android:interactionFeedbackType="none"
+
+    android:settingsText="@string/accessibility_service_settings"
+
+    android:summaryText="@string/accessibility_service_summary"
+
+    android:eventTypes="windowStateChanged|typeWindowContentChanged"
+
+    android:packageNames=""
+
+    android:accessibilityServiceId="accessibility_lock_service"
+
+    android:isAccessibilityTool="true" />
+</accessibility-service_config>

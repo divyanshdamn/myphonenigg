@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Overlay colors -->
+    <color name="overlay_bg">#000000AA</color>
+    <color name="on_overlay">#FFFFFF</color>
+    <color name="on_overlay_error">#FF5252</color>
+
+    <!-- Button background drawable colors (referenced in layouts) -->
+    <color name="btn_digit">#4A4A4A</color>
+    <color name="btn_action">#5A5A5A</color>
+    <color name="btn_submit">#2196F3</color>
+
+    <!-- App theme -->
+    <color name="primary">#673AB</color>
+    <color name="onPrimary">#FFFFFF</color>
+
+    <!-- Accessibility service description -->
+    <string name="accessibility_service_description">Accessibility Lock Service - Monitors window state changes</string>
+
+    <string name="accessibility_service_summary">Shows PIN overlay when device locked</string>
+
+    <string name="app_name">AccessibilityLock</string>
+</resources>
